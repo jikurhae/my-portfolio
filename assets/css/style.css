@@ -3,3 +3,39 @@
 @media(max-width:950px){.main-nav{gap:10px;font-size:9px}.exploration-grid{grid-template-columns:1fr 1fr}.exploration-card:last-child{grid-column:1/-1}.interest-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.section-shell{width:min(100% - 36px,540px)}.site-header{height:66px;padding-inline:18px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:66px;left:0;right:0;padding:14px 20px;background:#0b131a;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.main-nav.open{display:flex}.main-nav a{padding:9px 4px}.hero{display:flex;flex-direction:column;align-items:stretch;padding-top:55px;padding-bottom:80px;gap:35px}.hero h1{font-size:clamp(42px,12vw,60px)}.hero-visual{height:330px;max-width:none}.hero-meta{gap:10px}.strip-inner{align-items:flex-start;flex-direction:column;justify-content:center;gap:0;padding-block:13px}.strip-inner p{line-height:2}.content-section{padding-top:75px}.about-grid,.experience-grid,.future-grid,.contact-inner{grid-template-columns:1fr;gap:18px}.interest-grid,.security-grid,.evidence-grid,.exploration-grid{grid-template-columns:1fr}.exploration-card:last-child{grid-column:auto}.explore-summary{min-height:0}.career-feature{grid-template-columns:1fr;padding:22px;gap:12px}.career-symbol{width:62px;height:62px;font-size:36px}.comparison-row{grid-template-columns:1fr;gap:3px}.contact-inner{gap:25px}.contact-inner h2{font-size:43px}.site-footer{flex-wrap:wrap;padding-block:18px}.site-footer>span{order:3;width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+/* Profile photo area in section 01 */
+.profile-photo-card{display:flex;align-items:center;gap:20px;margin:0 0 26px;padding:16px;border:1px solid var(--line);border-radius:6px;background:linear-gradient(110deg,rgba(83,224,161,.07),rgba(16,27,37,.9));max-width:470px}
+.profile-photo-frame{width:116px;height:132px;flex:0 0 116px;position:relative;overflow:hidden;border:1px solid rgba(83,224,161,.4);border-radius:5px;background:#0a141b}
+.profile-photo-frame img{width:100%;height:100%;object-fit:cover;display:block}
+.profile-photo-placeholder{display:none;position:absolute;inset:0;place-content:center;text-align:center;gap:5px;color:var(--green);font-family:var(--mono)}
+.photo-placeholder-icon{font-size:26px;line-height:1}
+.profile-photo-placeholder strong{font-size:9px;letter-spacing:.08em}
+.profile-photo-placeholder small{font-size:8px;line-height:1.5;color:var(--muted)}
+.profile-photo-caption{display:flex;flex-direction:column;gap:5px}
+.profile-photo-caption .panel-label{border:0;padding:0;font-size:8px}
+.profile-photo-caption strong{font-size:14px}
+.profile-photo-caption small{font-size:10px;color:var(--muted)}
+@media(max-width:700px){.profile-photo-card{max-width:none}.profile-photo-frame{width:100px;height:116px;flex-basis:100px}}
+
+
+/* Evidence galleries placed within the relevant portfolio sections */
+.section-evidence{margin-top:30px;padding:22px;border:1px solid var(--line);border-radius:6px;background:rgba(13,21,29,.68)}
+.section-evidence-heading{margin-bottom:16px}
+.section-evidence-heading .panel-label{border:0;padding:0}
+.section-evidence-heading h3{font-size:16px;margin:7px 0 4px}
+.section-evidence-heading p{color:var(--muted);font-size:11px;line-height:1.7;margin:0;max-width:720px}
+.evidence-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.evidence-slot{margin:0;min-width:0;border:1px solid var(--line);border-radius:5px;overflow:hidden;background:var(--panel)}
+.evidence-image{height:165px;position:relative;background:linear-gradient(135deg,#101d26,#0a1118);border-bottom:1px solid var(--line)}
+.evidence-image img{width:100%;height:100%;object-fit:cover;display:block}
+.evidence-placeholder{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:5px;text-align:center;color:var(--green);font-family:var(--mono)}
+.evidence-placeholder span{font-size:26px;line-height:1}
+.evidence-placeholder strong{font-size:9px;letter-spacing:.08em}
+.evidence-placeholder small{font-size:8px;color:var(--muted);padding:0 8px;overflow-wrap:anywhere}
+.evidence-slot figcaption{display:flex;flex-direction:column;gap:4px;padding:11px}
+.evidence-slot figcaption strong{font-size:10px}
+.evidence-slot figcaption small{font-size:8px;color:var(--dim);overflow-wrap:anywhere}
+@media(max-width:700px){.section-evidence{padding:16px}.evidence-gallery{grid-template-columns:1fr 1fr}.evidence-image{height:135px}}
+@media(max-width:430px){.evidence-gallery{grid-template-columns:1fr}.evidence-image{height:180px}}
